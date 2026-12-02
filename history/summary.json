@@ -4,17 +4,17 @@
     "url": "https://coastguard.com.au",
     "icon": "https://icons.duckduckgo.com/ip3/coastguard.com.au.ico",
     "slug": "public-website",
-    "status": "down",
-    "uptime": "99.73%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "98.44%",
-    "uptimeMonth": "98.65%",
-    "uptimeYear": "98.40%",
-    "time": 3739,
-    "timeDay": 5108,
-    "timeWeek": 3552,
-    "timeMonth": 3614,
-    "timeYear": 3842,
+    "status": "up",
+    "uptime": "99.69%",
+    "uptimeDay": "17.33%",
+    "uptimeWeek": "86.68%",
+    "uptimeMonth": "95.94%",
+    "uptimeYear": "98.17%",
+    "time": 3747,
+    "timeDay": 7464,
+    "timeWeek": 4294,
+    "timeMonth": 3787,
+    "timeYear": 3852,
     "dailyMinutesDown": {
       "2026-02-17": 58,
       "2026-02-18": 36,
@@ -85,7 +85,8 @@
       "2026-10-24": 121,
       "2026-11-15": 434,
       "2026-11-27": 152,
-      "2026-12-01": 5
+      "2026-12-02": 964,
+      "2026-12-01": 226
     }
   },
   {
@@ -99,10 +100,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "84.51%",
-    "time": 388,
-    "timeDay": 400,
-    "timeWeek": 297,
-    "timeMonth": 401,
+    "time": 409,
+    "timeDay": 0,
+    "timeWeek": 299,
+    "timeMonth": 400,
     "timeYear": 414,
     "dailyMinutesDown": {
       "2026-03-02": 78,
@@ -182,9 +183,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 882,
-    "timeDay": 716,
-    "timeWeek": 860,
-    "timeMonth": 862,
+    "timeDay": 0,
+    "timeWeek": 855,
+    "timeMonth": 865,
     "timeYear": 875,
     "dailyMinutesDown": {}
   },
@@ -200,10 +201,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 1250,
-    "timeDay": 1114,
-    "timeWeek": 1384,
-    "timeMonth": 1357,
-    "timeYear": 1345,
+    "timeDay": 0,
+    "timeWeek": 1371,
+    "timeMonth": 1358,
+    "timeYear": 1346,
     "dailyMinutesDown": {
       "2026-08-12": 94
     }
@@ -214,7 +215,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/database-qsc.coastguard.com.au.ico",
     "slug": "database-old-qsc",
     "status": "down",
-    "uptime": "59.14%",
+    "uptime": "59.11%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -225,7 +226,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 1219,
+      "2026-12-02": 970,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -588,8 +590,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   },
   {
@@ -604,10 +605,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
     "time": 1966,
-    "timeDay": 1696,
-    "timeWeek": 2050,
-    "timeMonth": 2116,
-    "timeYear": 2030,
+    "timeDay": 0,
+    "timeWeek": 2040,
+    "timeMonth": 2127,
+    "timeYear": 2031,
     "dailyMinutesDown": {
       "2025-12-18": 87,
       "2025-12-21": 20,
