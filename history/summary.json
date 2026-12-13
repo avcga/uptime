@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "95.94%",
     "uptimeYear": "98.17%",
-    "time": 3805,
-    "timeDay": 2614,
-    "timeWeek": 5416,
-    "timeMonth": 3700,
-    "timeYear": 3890,
+    "time": 3813,
+    "timeDay": 5068,
+    "timeWeek": 5528,
+    "timeMonth": 3875,
+    "timeYear": 3902,
     "dailyMinutesDown": {
       "2026-02-17": 58,
       "2026-02-18": 36,
@@ -101,10 +101,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "84.51%",
     "time": 389,
-    "timeDay": 188,
-    "timeWeek": 325,
-    "timeMonth": 335,
-    "timeYear": 413,
+    "timeDay": 264,
+    "timeWeek": 320,
+    "timeMonth": 331,
+    "timeYear": 414,
     "dailyMinutesDown": {
       "2026-03-02": 78,
       "2026-03-03": 731,
@@ -182,11 +182,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 882,
-    "timeDay": 912,
-    "timeWeek": 916,
-    "timeMonth": 891,
-    "timeYear": 877,
+    "time": 881,
+    "timeDay": 855,
+    "timeWeek": 902,
+    "timeMonth": 887,
+    "timeYear": 876,
     "dailyMinutesDown": {}
   },
   {
@@ -201,10 +201,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 1257,
-    "timeDay": 1386,
-    "timeWeek": 1377,
-    "timeMonth": 1350,
-    "timeYear": 1356,
+    "timeDay": 1326,
+    "timeWeek": 1335,
+    "timeMonth": 1346,
+    "timeYear": 1357,
     "dailyMinutesDown": {
       "2026-08-12": 94
     }
@@ -215,7 +215,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/database-qsc.coastguard.com.au.ico",
     "slug": "database-old-qsc",
     "status": "down",
-    "uptime": "58.83%",
+    "uptime": "58.81%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -226,7 +226,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 838,
+      "2026-12-13": 725,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -589,8 +590,7 @@
       "2025-12-17": 1440,
       "2025-12-16": 1440,
       "2025-12-15": 1440,
-      "2025-12-14": 1440,
-      "2025-12-13": 1440
+      "2025-12-14": 1440
     }
   },
   {
@@ -605,10 +605,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
     "time": 1979,
-    "timeDay": 2193,
-    "timeWeek": 2265,
-    "timeMonth": 2145,
-    "timeYear": 2045,
+    "timeDay": 2069,
+    "timeWeek": 2162,
+    "timeMonth": 2134,
+    "timeYear": 2047,
     "dailyMinutesDown": {
       "2025-12-18": 87,
       "2025-12-21": 20,
