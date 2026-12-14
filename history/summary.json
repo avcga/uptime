@@ -11,10 +11,10 @@
     "uptimeMonth": "95.94%",
     "uptimeYear": "98.17%",
     "time": 3813,
-    "timeDay": 5068,
-    "timeWeek": 5528,
-    "timeMonth": 3875,
-    "timeYear": 3902,
+    "timeDay": 7521,
+    "timeWeek": 5987,
+    "timeMonth": 3936,
+    "timeYear": 3909,
     "dailyMinutesDown": {
       "2026-02-17": 58,
       "2026-02-18": 36,
@@ -95,15 +95,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/portal.coastguard.com.au.ico",
     "slug": "members-portal",
     "status": "up",
-    "uptime": "87.63%",
+    "uptime": "87.64%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "84.51%",
-    "time": 389,
-    "timeDay": 264,
-    "timeWeek": 320,
-    "timeMonth": 331,
+    "time": 410,
+    "timeDay": 339,
+    "timeWeek": 334,
+    "timeMonth": 335,
     "timeYear": 414,
     "dailyMinutesDown": {
       "2026-03-02": 78,
@@ -176,18 +176,20 @@
     "url": "https://safetrx.coastguard.com.au",
     "icon": "https://icons.duckduckgo.com/ip3/safetrx.coastguard.com.au.ico",
     "slug": "safe-trx",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 881,
-    "timeDay": 855,
-    "timeWeek": 902,
-    "timeMonth": 887,
+    "time": 882,
+    "timeDay": 797,
+    "timeWeek": 875,
+    "timeMonth": 888,
     "timeYear": 876,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-14": 5
+    }
   },
   {
     "name": "Database (New)",
@@ -201,10 +203,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 1257,
-    "timeDay": 1326,
-    "timeWeek": 1335,
-    "timeMonth": 1346,
-    "timeYear": 1357,
+    "timeDay": 1265,
+    "timeWeek": 1267,
+    "timeMonth": 1347,
+    "timeYear": 1358,
     "dailyMinutesDown": {
       "2026-08-12": 94
     }
@@ -215,7 +217,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/database-qsc.coastguard.com.au.ico",
     "slug": "database-old-qsc",
     "status": "down",
-    "uptime": "58.81%",
+    "uptime": "58.78%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -226,7 +228,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-13": 725,
+      "2026-12-14": 580,
+      "2026-12-13": 1440,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -589,8 +592,7 @@
       "2025-12-18": 1440,
       "2025-12-17": 1440,
       "2025-12-16": 1440,
-      "2025-12-15": 1440,
-      "2025-12-14": 1440
+      "2025-12-15": 1440
     }
   },
   {
@@ -605,9 +607,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.83%",
     "time": 1979,
-    "timeDay": 2069,
-    "timeWeek": 2162,
-    "timeMonth": 2134,
+    "timeDay": 1944,
+    "timeWeek": 2111,
+    "timeMonth": 2133,
     "timeYear": 2047,
     "dailyMinutesDown": {
       "2025-12-18": 87,
